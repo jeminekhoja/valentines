@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Loveyyyyyy 💕</title>
+
+ 
+
+<style>
+
+body {
+
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+
+  text-align: center;
+
+  background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+
+  height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  overflow: hidden;
+
+}
+
+ 
+
+.container {
+
+  background: white;
+
+  padding: 40px;
+
+  border-radius: 25px;
+
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+
+  max-width: 400px;
+
+  width: 90%;
+
+  position: relative;
+
+}
+
+ 
+
+h1 {
+
+  color: #ff4d6d;
+
+}
+
+ 
+
+button {
+
+  padding: 12px 25px;
+
+  font-size: 16px;
+
+  border: none;
+
+  border-radius: 30px;
+
+  cursor: pointer;
+
+  margin: 10px;
+
+}
+
+ 
+
+#yesBtn {
+
+  background-color: #ff4d6d;
+
+  color: white;
+
+}
+
+ 
+
+#noBtn {
+
+  background-color: #ddd;
+
+  position: absolute;
+
+}
+
+ 
+
+.message {
+
+  margin-top: 20px;
+
+  color: #ff4d6d;
+
+  font-size: 18px;
+
+  display: none;
+
+}
+
+ 
+
+.heart {
+
+  position: absolute;
+
+  bottom: -20px;
+
+  font-size: 20px;
+
+  animation: floatUp 6s linear infinite;
+
+}
+
+ 
+
+@keyframes floatUp {
+
+  0% { transform: translateY(0); opacity: 1; }
+
+  100% { transform: translateY(-100vh); opacity: 0; }
+
+}
+
+ 
+
+iframe {
+
+  position: fixed;
+
+  bottom: 10px;
+
+  right: 10px;
+
+  width: 250px;
+
+  height: 140px;
+
+}
+
+</style>
+
+</head>
+
+ 
+
+<body>
+
+ 
+
+<div class="container">
+
+  <h1>Loveyyyyyy 💕</h1>
+
+  <h2>Will You Be My Valentine? 💖</h2>
+
+ 
+
+  <div style="position:relative; height:100px;">
+
+    <button id="yesBtn">YES 😍</button>
+
+    <button id="noBtn">No 😢</button>
+
+  </div>
+
+ 
+
+  <div id="loveMessage" class="message">
+
+    YAYYYYYY 😭💗 
+
+    You just made me the happiest girl ever. 
+
+    I love you so so so much Loveyyyyyy 🥹💍 
+
+    — From Jemine 💕
+
+  </div>
+
+</div>
+
+ 
+
+<iframe
+
+src="https://www.youtube.com/embed/2Vv-BfVoq4g?autoplay=1&mute=1&controls=1"
+
+allow="autoplay; encrypted-media">
+
+</iframe>
+
+ 
+
+<script>
+
+const noBtn = document.getElementById("noBtn");
+
+const yesBtn = document.getElementById("yesBtn");
+
+const message = document.getElementById("loveMessage");
+
+ 
+
+noBtn.addEventListener("mouseover", function() {
+
+  const x = Math.random() * 250;
+
+  const y = Math.random() * 60;
+
+  noBtn.style.left = x + "px";
+
+  noBtn.style.top = y + "px";
+
+});
+
+ 
+
+yesBtn.addEventListener("click", function() {
+
+  message.style.display = "block";
+
+});
+
+ 
+
+function createHeart() {
+
+  const heart = document.createElement("div");
+
+  heart.classList.add("heart");
+
+  heart.innerHTML = "💖";
+
+  heart.style.left = Math.random() * 100 + "vw";
+
+  heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 6000);
+
+}
+
+ 
+
+setInterval(createHeart, 500);
+
+</script>
+
+ 
+
+</body>
+
+</html>
